@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       total_enrollment   R-squared:                       0.991
+Model:                            OLS   Adj. R-squared:                  0.989
+Method:                 Least Squares   F-statistic:                     733.4
+Date:                Wed, 23 Dec 2026   Prob (F-statistic):           2.09e-21
+Time:                        13:49:29   Log-Likelihood:                -260.47
+No. Observations:                  25   AIC:                             528.9
+Df Residuals:                      21   BIC:                             533.8
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==================================================================================
+                     coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const          -5551.3734   3961.354     -1.401      0.176   -1.38e+04    2686.713
+schools          -99.7733     31.890     -3.129      0.005    -166.091     -33.455
+classrooms        53.3559      7.633      6.990      0.000      37.483      69.229
+total_teachers    -2.0499      3.637     -0.564      0.579      -9.613       5.513
+==============================================================================
+Omnibus:                        5.038   Durbin-Watson:                   1.925
+Prob(Omnibus):                  0.081   Jarque-Bera (JB):                3.976
+Skew:                           0.328   Prob(JB):                        0.137
+Kurtosis:                       4.840   Cond. No.                     1.36e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.36e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.
