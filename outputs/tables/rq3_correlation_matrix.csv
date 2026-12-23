@@ -1,0 +1,5 @@
+,schools,classrooms,total_teachers,total_enrollment
+schools,1.0,0.936,0.742,0.888
+classrooms,0.936,1.0,0.919,0.989
+total_teachers,0.742,0.919,1.0,0.943
+total_enrollment,0.888,0.989,0.943,1.0
